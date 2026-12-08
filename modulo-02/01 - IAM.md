@@ -8,4 +8,4 @@ Por exemplo, dentro de uma empresa, você pode ter desenvolvedores que utilizam 
 
 O IAM permite definir essas diferentes permissões de acesso.
 
-![alt text](/modulo-02/imagens/estrutura-iam.png)
+![alt text](/imagens/estrutura-iam.png)
